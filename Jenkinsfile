@@ -3,9 +3,9 @@ pipeline {
     agent any
 
     environment {
-        APP_REPO = 'Somitraa/webhook-practice'
+        APP_REPO = 'Somitraa/webhook'
         EVALUATOR_REPO =
-            'https://github.com/Somitraa/code-evaluator.git'
+            'https://github.com/Somitraa/evaluator.git'
     }
 
     stages {
